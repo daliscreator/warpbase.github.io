@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Warpbase</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      --bg: #0e0f13;
+      --panel: #151823;
+      --border: #23273a;
+      --text: #e8e9f1;
+      --muted: #9aa0b5;
+      --accent: #4f7cff;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      padding: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    header p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .mod-row {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 16px;
+      padding: 16px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .mod-row:hover {
+      border-color: var(--accent);
+      background: #181c2b;
+    }
+
+    .mod-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #4f7cff, #7a5cff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      color: white;
+      user-select: none;
+    }
+
+    .mod-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .mod-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .mod-title span {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 14px;
+    }
+
+    .mod-desc {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Warpbase</h1>
+    <p>Community extensions for TurboWarp</p>
+  </header>
+
+  <main>
+
+    <!-- Extension row -->
+    <div class="mod-row">
+      <div class="mod-icon">WP</div>
+      <div class="mod-content">
+        <div class="mod-title">
+          Physics Plus <span>by Rernat</span>
+        </div>
+        <div class="mod-desc">
+          Adds advanced physics blocks including velocity, acceleration, and collision helpers.
+        </div>
+      </div>
+    </div>
+
+    <!-- Duplicate row example -->
+    <div class="mod-row">
+      <div class="mod-icon">UT</div>
+      <div class="mod-content">
+        <div class="mod-title">
+          Utils Pack <span>by warpdev</span>
+        </div>
+        <div class="mod-desc">
+          Common utility blocks for math, strings, lists, and debugging.
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    Not affiliated with TurboWarp. Community-run platform.
+  </footer>
+
+</body>
+</html>
